@@ -1,2 +1,4 @@
 venv
 .env
+LangChain Document Loaders/books/*.pdf
+__pycache__/
